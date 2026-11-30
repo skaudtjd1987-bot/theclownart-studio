@@ -2,3 +2,7 @@
 	path = lunera-multiplayer
 	url = https://github.com/skaudtjd1987-bot/manhwa-viewer.git
 	branch = lunera-multiplayer-dev
+[submodule "lunera-multiplex"]
+	path = lunera-multiplex
+	url = https://github.com/skaudtjd1987-bot/manhwa-viewer.git
+	branch = lunera-multiplex-ipad-web
