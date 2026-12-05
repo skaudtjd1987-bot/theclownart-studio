@@ -1,7 +1,7 @@
 [submodule "lunera-multiplayer"]
 	path = lunera-multiplayer
 	url = https://github.com/skaudtjd1987-bot/manhwa-viewer.git
-	branch = lunera-multiplayer-dev
+	branch = lunera-viewer-release
 [submodule "lunera-multiplex"]
 	path = lunera-multiplex
 	url = https://github.com/skaudtjd1987-bot/manhwa-viewer.git
